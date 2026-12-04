@@ -1,34 +1,34 @@
 {
   "product": "切片工坊",
-  "release_id": "qp-cloud-client-20261203-r9",
-  "version": "56.3.2",
-  "tag": "v56.3.2-r9",
-  "archive_name": "qiepian-studio-r9.zip",
-  "archive_size": 7455100768,
-  "archive_sha256": "ed9f471efaaaf885d8e342da8959277b35f51e6e42148c9dbc8a44387f7d5a04",
+  "release_id": "qp-cloud-client-20261204-r10",
+  "version": "56.3.3",
+  "tag": "v56.3.3-r10",
+  "archive_name": "qiepian-studio-r10.zip",
+  "archive_size": 7449146172,
+  "archive_sha256": "92f603383514de464a1791c47499bbe813c4b7c4f83e00f859f9df61044c7d40",
   "exe_rel_path": "切片工坊/切片工坊.exe",
-  "exe_sha256": "e339b2aa4b1dd56d0e48f0119e598820802e563329dae2a23834cc5f7b9209d5",
+  "exe_sha256": "f4be5e9d171489eb82ff4f97a198a062df94fcc145a48593248780713cada46b",
   "installed_min_free_gb": 20,
   "parts": [
     {
-      "name": "qiepian-studio-r9.zip.001",
+      "name": "qiepian-studio-r10.zip.001",
       "size": 1887436800,
-      "sha256": "ec7dd00ef5c5c1d8ab4346e87f79a94ad4d913e7ee1c869216c12cb10ef5a68d"
+      "sha256": "557c545682eaf32fdff1b2b0677a55e87d8e8848b15f16b976bd48f70f8030df"
     },
     {
-      "name": "qiepian-studio-r9.zip.002",
+      "name": "qiepian-studio-r10.zip.002",
       "size": 1887436800,
-      "sha256": "7a8d7f863a172e65d1d2622d1cf262c848cf3fa5b138a0c8977c27a20f87a260"
+      "sha256": "686371d7e7ea1ac23942122399a3bd34528d70dcd4ffe836f11a92bcef73549f"
     },
     {
-      "name": "qiepian-studio-r9.zip.003",
+      "name": "qiepian-studio-r10.zip.003",
       "size": 1887436800,
-      "sha256": "851a225094f6804692a7dac853d5ee66b00bb52e45ae308e56502a8223db2bdf"
+      "sha256": "244b2cc0fe431c6a978bd09361c0004e08aa493d61f724a716ec445c6adb8cc7"
     },
     {
-      "name": "qiepian-studio-r9.zip.004",
-      "size": 1792790368,
-      "sha256": "f2b0baefb314c978fb79768bb3d51b5bd76511ebb73b3b295acf8508d9349bc0"
+      "name": "qiepian-studio-r10.zip.004",
+      "size": 1786835772,
+      "sha256": "02a31725e678e85c386efaf2e99ad63ebd64298e84db3c3d77ce6e0eacb6e9c4"
     }
   ]
 }
